@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="#made-for-the-way-you-read">The reading experience</a> ·
-  <a href="#install">Install</a> ·
+  <a href="https://github.com/idcesares/bifolio/releases"><strong>Download for Android</strong></a> ·
+  <a href="#install">Install guide</a> ·
   <a href="#build-from-source">Build</a> ·
   <a href="#privacy--license">Privacy &amp; license</a>
 </p>
@@ -23,9 +23,10 @@
 ---
 
 <p align="center">
-  <img src="feature/reader/src/test/screenshots/dm-05-book-paper.png" alt="Bifolio showing a two-page reading spread in the Paper theme" width="640">
+  <img src="feature/reader/src/test/screenshots/dm-01-phone-portrait-paper.png" alt="Bifolio showing a single reading page on a phone" width="150">
+  <img src="feature/reader/src/test/screenshots/dm-05-book-paper.png" alt="Bifolio showing a two-page reading spread on an open foldable" width="380">
   <br>
-  <sub>Paper · a simulated foldable spread</sub>
+  <sub>Paper theme on a simulated phone and foldable</sub>
 </p>
 
 > *A bifolio is one sheet folded into two leaves.*
